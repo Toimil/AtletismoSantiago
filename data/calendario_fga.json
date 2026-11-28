@@ -120,7 +120,7 @@
         "start": "2026-11-15"
     },
     {
-        "title": "XIX Campionato Xunta de Galicia de Marcha de Inverno",
+        "title": "XIX Campionato Xunta de Galicia de Marcha de Inverno 2026",
         "place": "Pontevedra",
         "url": "https://atletismo.gal/competicions/xix-campionato-xunta-de-galicia-de-marcha-de-inverno/",
         "start": "2026-11-21"
@@ -396,6 +396,12 @@
         "start": "2026-12-26"
     },
     {
+        "title": "Trofeo EDUSPORTIA 2026",
+        "place": "Ourense",
+        "url": "https://atletismo.gal/competicions/trofeo-edusportia-2026/",
+        "start": "2026-12-26"
+    },
+    {
         "title": "Circuíto Galego de Marcha Atlética 2026 – Xornada Ames",
         "place": "Ames",
         "url": "https://atletismo.gal/competicions/circuito-galego-de-marcha-atletica-2026-xornada-ames/",
@@ -457,7 +463,7 @@
     },
     {
         "title": "III Circuíto Galego de Lanzamentos Longos – 1ª Xornada",
-        "place": "A designar",
+        "place": "Ordes",
         "url": "https://atletismo.gal/competicions/iii-circuito-galego-de-lanzamentos-longos-1a-xornada/",
         "start": "2027-01-09"
     },
@@ -535,7 +541,7 @@
     },
     {
         "title": "III Circuíto Galego de Lanzamentos Longos – 2ª Xornada",
-        "place": "A designar",
+        "place": "Ordes",
         "url": "https://atletismo.gal/competicions/iii-circuito-galego-de-lanzamentos-longos-2a-xornada/",
         "start": "2027-01-24"
     },
