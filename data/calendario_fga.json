@@ -1,239 +1,5 @@
 [
     {
-        "title": "IX Cross Ponte Romana 2026",
-        "place": "Lugo",
-        "url": "https://atletismo.gal/competicions/ix-cross-ponte-romana-2026/",
-        "start": "2026-11-01"
-    },
-    {
-        "title": "XOGADE – Cros Carballo 2026",
-        "place": "Carballo",
-        "url": "https://atletismo.gal/competicions/xogade-cros-carballo-2026/",
-        "start": "2026-11-06"
-    },
-    {
-        "title": "PGTA 2026 – Sesión Técnica Valos (PNTD)",
-        "place": "Lugo",
-        "url": "https://atletismo.gal/competicions/pgta-2026-sesion-tecnica-valos-pntd/",
-        "start": "2026-11-07"
-    },
-    {
-        "title": "I Circuíto de Atletismo Concello de Vigo – 3ª Xornada",
-        "place": "Vigo",
-        "url": "https://atletismo.gal/competicions/i-circuito-de-atletismo-concello-de-vigo-3a-xornada/",
-        "start": "2026-11-07"
-    },
-    {
-        "title": "I Cros Concello de Carballo",
-        "place": "Carballo",
-        "url": "https://atletismo.gal/competicions/i-cros-concello-de-carballo/",
-        "start": "2026-11-07"
-    },
-    {
-        "title": "IV Circuíto Deputación A Coruña en Pista 2026 – 1ª Xornada",
-        "place": "Santiago de Compostela",
-        "url": "https://atletismo.gal/competicions/iv-circuito-deputacion-a-coruna-en-pista-2026-1a-xornada/",
-        "start": "2026-11-07"
-    },
-    {
-        "title": "IV Circuíto Deputación A Coruña en Pista 2026",
-        "place": "Varias sedes",
-        "url": "https://atletismo.gal/competicions/iv-circuito-deputacion-a-coruna-en-pista-2026/",
-        "start": "2026-11-07"
-    },
-    {
-        "title": "XLIX Carreira Pedestre Popular do San Martiño",
-        "place": "Ourense",
-        "url": "https://atletismo.gal/competicions/xlix-carreira-pedestre-popular-do-san-martino/",
-        "start": "2026-11-08"
-    },
-    {
-        "title": "IX Trail das Bestas",
-        "place": "Muras",
-        "url": "https://atletismo.gal/competicions/ix-trail-das-bestas/",
-        "start": "2026-11-08"
-    },
-    {
-        "title": "XIII Milla Solidaria Anedia",
-        "place": "Pontevedra",
-        "url": "https://atletismo.gal/competicions/xiii-milla-solidaria-anedia/",
-        "start": "2026-11-08"
-    },
-    {
-        "title": "III Cros Cidade de Pontevedra",
-        "place": "Pontevedra",
-        "url": "https://atletismo.gal/competicions/iii-cros-cidade-de-pontevedra/",
-        "start": "2026-11-08"
-    },
-    {
-        "title": "XIII “Ferrol, en marcha contra o cancro”",
-        "place": "Ferrol",
-        "url": "https://atletismo.gal/competicions/xiii-ferrol-en-marcha-contra-o-cancro/",
-        "start": "2026-11-08"
-    },
-    {
-        "title": "PGTA 2026 – Sesión Técnica Trail Running (PNTD)",
-        "place": "Cuntis",
-        "url": "https://atletismo.gal/competicions/pgta-2026-sesion-tecnica-trail-running-pntd/",
-        "start": "2026-11-14"
-    },
-    {
-        "title": "PGTA 2026 – Sesión Técnica Marcha (PNTD)",
-        "place": "Santiago de Compostela",
-        "url": "https://atletismo.gal/competicions/pgta-2026-sesion-tecnica-marcha-pntd/",
-        "start": "2026-11-14"
-    },
-    {
-        "title": "Corresan Ruta da Prata 2026 – Manolo Moure – XII Circuíto Carreiras Saudables CorreSan",
-        "place": "Santiago de Compostela",
-        "url": "https://atletismo.gal/competicions/corresan-ruta-da-prata-manolo-moure-xii-circuito-carreiras-saudables-corresan/",
-        "start": "2026-11-14"
-    },
-    {
-        "title": "IV Circuíto Deputación A Coruña en Pista 2026 – 2ª Xornada",
-        "place": "A Coruña",
-        "url": "https://atletismo.gal/competicions/iv-circuito-deputacion-a-coruna-en-pista-2025-2a-xornada/",
-        "start": "2026-11-14"
-    },
-    {
-        "title": "Campionato de España Máster 5 Km. ruta 2026",
-        "place": "Negreira",
-        "url": "https://atletismo.gal/competicions/campionato-de-espana-master-5-km-ruta-2026/",
-        "start": "2026-11-15"
-    },
-    {
-        "title": "XLV Carreira Internacional de Negreira – A Clásica",
-        "place": "Negreira",
-        "url": "https://atletismo.gal/competicions/xlv-carreira-internacional-de-negreira-a-clasica/",
-        "start": "2026-11-15"
-    },
-    {
-        "title": "XXVIII A 21 Media Maratón de Vigo",
-        "place": "Vigo",
-        "url": "https://atletismo.gal/competicions/xxviii-la21-media-maraton-de-vigo/",
-        "start": "2026-11-15"
-    },
-    {
-        "title": "IX Carreira e Andaina das Cidades Contra o Cancro de Páncreas",
-        "place": "Vilamartín de Valdeorras",
-        "url": "https://atletismo.gal/competicions/ix-carreira-e-andaina-das-cidades-contra-o-cancro-de-pancreas/",
-        "start": "2026-11-15"
-    },
-    {
-        "title": "XIX Campionato Xunta de Galicia de Marcha de Inverno 2026",
-        "place": "Pontevedra",
-        "url": "https://atletismo.gal/competicions/xix-campionato-xunta-de-galicia-de-marcha-de-inverno/",
-        "start": "2026-11-21"
-    },
-    {
-        "title": "I Circuíto de Atletismo en Pista Deputación de Pontevedra – Xornada 3",
-        "place": "Vigo",
-        "url": "https://atletismo.gal/competicions/i-circuito-de-atletismo-en-pista-deputacion-de-pontevedra-xornada-3/",
-        "start": "2026-11-21"
-    },
-    {
-        "title": "PGTA 2026 – Sesión Técnica Saltos Verticais (mañá)",
-        "place": "Vigo",
-        "url": "https://atletismo.gal/competicions/pgta-2026-sesion-tecnica-saltos-verticais-mana/",
-        "start": "2026-11-21"
-    },
-    {
-        "title": "PGTA 2026 – Sesión Técnica Saltos Verticais (tarde)",
-        "place": "Lugo",
-        "url": "https://atletismo.gal/competicions/pgta-2026-sesion-tecnica-saltos-verticais-tarde/",
-        "start": "2026-11-21"
-    },
-    {
-        "title": "III Carreira Camiños da Vía Verde – Deputación da Coruña",
-        "place": "Ordes",
-        "url": "https://atletismo.gal/competicions/iii-carreira-caminos-da-via-verde-deputacion-da-coruna/",
-        "start": "2026-11-21"
-    },
-    {
-        "title": "III Milla Cidade de Vigo",
-        "place": "Vigo",
-        "url": "https://atletismo.gal/competicions/iii-milla-cidade-de-vigo/",
-        "start": "2026-11-21"
-    },
-    {
-        "title": "Xogade – Cros – ADE As Burgas – Fase Previa 2026/2027",
-        "place": "Pereiro de Aguiar, O",
-        "url": "https://atletismo.gal/competicions/xogade-cros-ade-as-burgas-fase-previa-2026-2027/",
-        "start": "2026-11-21"
-    },
-    {
-        "title": "I Carreira das Cidades contra o Cancro de Páncreas",
-        "place": "Santiago de Compostela",
-        "url": "https://atletismo.gal/competicions/i-carreira-das-cidades-contra-o-cancro-de-pancreas/",
-        "start": "2026-11-22"
-    },
-    {
-        "title": "XIV Carreira Popular Novo Mesoiro",
-        "place": "Coruña, A",
-        "url": "https://atletismo.gal/competicions/xiv-carreira-popular-novo-mesoiro/",
-        "start": "2026-11-22"
-    },
-    {
-        "title": "XI Carreira Pedestre de Ribadavia",
-        "place": "Ribadavia",
-        "url": "https://atletismo.gal/competicions/xi-carreira-pedestre-de-ribadavia/",
-        "start": "2026-11-22"
-    },
-    {
-        "title": "XVIII Carreira Popular dos Santiños",
-        "place": "Barco de Valdeorras, O",
-        "url": "https://atletismo.gal/competicions/xviii-carreira-popular-dos-santinos/",
-        "start": "2026-11-22"
-    },
-    {
-        "title": "VII Carreira e Camiñada contra a Violencia Machista",
-        "place": "Ferrol",
-        "url": "https://atletismo.gal/competicions/vii-carreira-e-caminada-contra-a-violencia-machista/",
-        "start": "2026-11-22"
-    },
-    {
-        "title": "Asemblea Xeral Ordinaria FGA – 22/11/2026",
-        "place": "Santiago de Compostela",
-        "url": "https://atletismo.gal/competicions/asemblea-xeral-ordinaria-fga-22-11-2026/",
-        "start": "2026-11-22"
-    },
-    {
-        "title": "I Circuíto de Atletismo en Pista Deputación de Pontevedra – Xornada 4",
-        "place": "Pontevedra",
-        "url": "https://atletismo.gal/competicions/i-circuito-de-atletismo-en-pista-deputacion-de-pontevedra-xornada-4/",
-        "start": "2026-11-28"
-    },
-    {
-        "title": "PGTA 2026 – II Sesión Técnica Lanzamentos",
-        "place": "Pontevedra",
-        "url": "https://atletismo.gal/competicions/pgta-2026-ii-sesion-tecnica-lanzamentos/",
-        "start": "2026-11-28"
-    },
-    {
-        "title": "XXIX Cros Guillelme Brown",
-        "place": "Pereiro de Aguiar, O",
-        "url": "https://atletismo.gal/competicions/xxix-cros-guillelme-brown/",
-        "start": "2026-11-28"
-    },
-    {
-        "title": "PGTA 2026 – Sesión Técnica Salto de Altura (PNTD)",
-        "place": "Vigo",
-        "url": "https://atletismo.gal/competicions/pgta-2026-sesion-tecnica-salto-de-altura-pntd/",
-        "start": "2026-11-28"
-    },
-    {
-        "title": "IV Circuíto Deputación A Coruña en Pista 2026 – 3ª Xornada",
-        "place": "Ferrol",
-        "url": "https://atletismo.gal/competicions/iv-circuito-deputacion-a-coruna-en-pista-2026-3a-xornada/",
-        "start": "2026-11-28"
-    },
-    {
-        "title": "Xogade – Cros – Horario Lectivo – Aldea Novas – 1ª Xornada Previa – 2026/2027",
-        "place": "Ames",
-        "url": "https://atletismo.gal/competicions/xogade-cros-horario-lectivo-aldea-novas-1a-xornada-previa-2026-2027/",
-        "start": "2026-11-30"
-    },
-    {
         "title": "Xogade – Cros – Horario Lectivo – Aldea Novas – 2ª Xornada Previa – 2026/2027",
         "place": "Ames",
         "url": "https://atletismo.gal/competicions/xogade-cros-horario-lectivo-aldea-novas-2a-xornada-previa-2026-2027/",
@@ -592,5 +358,95 @@
         "place": "A designar",
         "url": "https://atletismo.gal/competicions/xi-campionato-xunta-de-galicia-de-lanzamentos-longos-master/",
         "start": "2027-01-31"
+    },
+    {
+        "title": "XI Campionato Xunta de Galicia de Lanzamentos Longos Sub20 – Sub18",
+        "place": "A designar",
+        "url": "https://atletismo.gal/competicions/xi-campionato-xunta-de-galicia-de-lanzamentos-longos-sub20-sub18/",
+        "start": "2027-02-06"
+    },
+    {
+        "title": "Campionato de España Sub23 Short Track 2027",
+        "place": "Ourense",
+        "url": "https://atletismo.gal/competicions/campionato-de-espana-sub23-short-track-2027/",
+        "start": "2027-02-06"
+    },
+    {
+        "title": "III Meeting Internacional de Ourense en Pista Curta",
+        "place": "Ourense",
+        "url": "https://atletismo.gal/competicions/iii-meeting-internacional-de-ourense-en-pista-curta/",
+        "start": "2027-02-13"
+    },
+    {
+        "title": "XVI Campionato Xunta de Galicia de Lanzamentos Longos Absoluto – Sub23",
+        "place": "A designar",
+        "url": "https://atletismo.gal/competicions/xvi-campionato-xunta-de-galicia-de-lanzamentos-longos-absoluto-sub23/",
+        "start": "2027-02-14"
+    },
+    {
+        "title": "Campionato Xunta de Galicia de Campo a Través Sub14 – Sub12 – Sub10 2027 – XXX Memorial Alejandro Lorenzo",
+        "place": "A designar",
+        "url": "https://atletismo.gal/competicions/campionato-xunta-de-galicia-de-campo-a-traves-sub14-sub12-sub10-2027-xxx-memorial-alejandro-lorenzo/",
+        "start": "2027-02-20"
+    },
+    {
+        "title": "Xogade – Campionato de Galicia de Cros Escolar 2026/2027",
+        "place": "A designar",
+        "url": "https://atletismo.gal/competicions/xogade-campionato-de-galicia-de-cros-escolar-2026-2027/",
+        "start": "2027-02-20"
+    },
+    {
+        "title": "XL Campionato Xunta de Galicia de Campo a Través Máster",
+        "place": "A designar",
+        "url": "https://atletismo.gal/competicions/xl-campionato-xunta-de-galicia-de-campo-a-traves-master/",
+        "start": "2027-02-20"
+    },
+    {
+        "title": "Campionato Xunta de Galicia de Probas Combinadas Sub18 – Sub20 en Pista Curta 2027",
+        "place": "Ourense",
+        "url": "https://atletismo.gal/competicions/campionato-xunta-de-galicia-de-probas-combinadas-sub18-sub20-en-pista-curta-2027/",
+        "start": "2027-02-20"
+    },
+    {
+        "title": "XXXII Campionato Xunta de Galicia de Atletismo Sub18 en Pista Curta",
+        "place": "Ourense",
+        "url": "https://atletismo.gal/competicions/xxxii-campionato-xunta-de-galicia-de-atletismo-sub18-en-pista-curta/",
+        "start": "2027-02-27"
+    },
+    {
+        "title": "Campionato de España de Milla – 5 Km. – Medio Maratón 2027",
+        "place": "Coruña, A",
+        "url": "https://atletismo.gal/competicions/campionato-de-espana-de-milla-5-km-medio-maraton-2027/",
+        "start": "2027-02-27"
+    },
+    {
+        "title": "II Carreira e Camiñada Solidaria Gatocan Oroso",
+        "place": "Oroso - Sigüeiro",
+        "url": "https://atletismo.gal/competicions/ii-carreira-e-caminada-solidaria-gatocan-oroso/",
+        "start": "2027-02-27"
+    },
+    {
+        "title": "III Carreira Terra do Queixo",
+        "place": "Arzúa",
+        "url": "https://atletismo.gal/competicions/iii-carreira-terra-do-queixo/",
+        "start": "2027-02-28"
+    },
+    {
+        "title": "Campionato de Galicia de Marcha Máster en Pista Curta 2027",
+        "place": "Ourense",
+        "url": "https://atletismo.gal/competicions/campionato-de-galicia-de-marcha-master-en-pista-curta-2027/",
+        "start": "2027-02-28"
+    },
+    {
+        "title": "XIX Medio Maratón Coruña 21",
+        "place": "Coruña, A",
+        "url": "https://atletismo.gal/competicions/xix-medio-maraton-coruna-21/",
+        "start": "2027-02-28"
+    },
+    {
+        "title": "IX Copa de Clubs Máster en Pista Curta",
+        "place": "Ourense",
+        "url": "https://atletismo.gal/competicions/ix-copa-de-clubs-master-en-pista-curta/",
+        "start": "2027-02-28"
     }
 ]
