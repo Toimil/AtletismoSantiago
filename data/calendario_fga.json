@@ -198,6 +198,12 @@
         "start": "2026-12-23"
     },
     {
+        "title": "6º Xornada Atletismo Deputación de Lugo 2026",
+        "place": "Lugo",
+        "url": "https://atletismo.gal/competicions/6o-xoranda-atletismo-deputacion-de-lugo-2026/",
+        "start": "2026-12-23"
+    },
+    {
         "title": "III San Silvestre do Pino",
         "place": "Pino, O",
         "url": "https://atletismo.gal/competicions/iii-san-silvestre-do-pino/",
@@ -207,6 +213,18 @@
         "title": "Trofeo EDUSPORTIA 2026",
         "place": "Ourense",
         "url": "https://atletismo.gal/competicions/trofeo-edusportia-2026/",
+        "start": "2026-12-26"
+    },
+    {
+        "title": "III San Silvestre Solidaria SR Calo",
+        "place": "Teo",
+        "url": "https://atletismo.gal/competicions/iii-san-silvestre-solidaria-sr-calo/",
+        "start": "2026-12-26"
+    },
+    {
+        "title": "Carreira de Nadal de Fene 2026",
+        "place": "Fene",
+        "url": "https://atletismo.gal/competicions/xii-san-silvestre-concello-de-fene/",
         "start": "2026-12-26"
     },
     {
@@ -267,6 +285,12 @@
         "title": "San Silvestre de Santiago 2026",
         "place": "Santiago de Compostela",
         "url": "https://atletismo.gal/competicions/san-silvestre-de-santiago-2026/",
+        "start": "2026-12-31"
+    },
+    {
+        "title": "V San Silvestre Concello de Neda",
+        "place": "Neda",
+        "url": "https://atletismo.gal/competicions/v-san-silvestre-concello-de-neda-2/",
         "start": "2026-12-31"
     },
     {
@@ -336,9 +360,21 @@
         "start": "2027-01-17"
     },
     {
+        "title": "XLIII Carreira Popular San Xiao",
+        "place": "Ferrol",
+        "url": "https://atletismo.gal/competicions/xliii-carreira-popular-san-xiao/",
+        "start": "2027-01-17"
+    },
+    {
         "title": "Control de Invierno La Mochila del Deporte 2027",
         "place": "Coruña, A",
         "url": "https://atletismo.gal/competicions/control-de-invierno-la-mochila-del-deporte-2027/",
+        "start": "2027-01-22"
+    },
+    {
+        "title": "Control de Inverno – La Mochila del Deporte 2026",
+        "place": "A Coruña",
+        "url": "https://atletismo.gal/competicions/control-de-inverno-la-mochila-del-deporte-2026/",
         "start": "2027-01-22"
     },
     {
