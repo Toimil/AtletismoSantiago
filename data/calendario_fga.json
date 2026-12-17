@@ -294,6 +294,12 @@
         "start": "2026-12-31"
     },
     {
+        "title": "A Trintaeundoce (San Silvestre Naronesa 2026)",
+        "place": "Narón",
+        "url": "https://atletismo.gal/competicions/a-trintaeundoce-san-silvestre-naronesa-2026/",
+        "start": "2026-12-31"
+    },
+    {
         "title": "VIII Trofeo + Deporte La Región en Pista Curta",
         "place": "Ourense",
         "url": "https://atletismo.gal/competicions/viii-trofeo-deporte-la-region-en-pista-curta/",
@@ -426,12 +432,6 @@
         "start": "2027-01-30"
     },
     {
-        "title": "XXXVIII Campionato Xunta de Galicia Sub16 de 600 m. – 1.000 m. – 3.000 m. en Pista Curta",
-        "place": "Ourense",
-        "url": "https://atletismo.gal/competicions/xxxviii-campionato-xunta-de-galicia-sub16-de-600-m-1-000-m-3-000-m-en-pista-curta/",
-        "start": "2027-01-30"
-    },
-    {
         "title": "IX Campionato Xunta de Galicia de Lanzamentos Longos Sub16",
         "place": "A designar",
         "url": "https://atletismo.gal/competicions/ix-campionato-xunta-de-galicia-de-lanzamentos-longos-sub16/",
@@ -442,6 +442,12 @@
         "place": "Ourense",
         "url": "https://atletismo.gal/competicions/campionato-de-espana-de-short-track-por-clubs-copa-joma-copa-iberdrola-2027/",
         "start": "2027-01-30"
+    },
+    {
+        "title": "XXXVIII Campionato Xunta de Galicia Sub16 de 600 m. – 1.000 m. – 3.000 m. en Pista Curta",
+        "place": "Ourense",
+        "url": "https://atletismo.gal/competicions/xxxviii-campionato-xunta-de-galicia-sub16-de-600-m-1-000-m-3-000-m-en-pista-curta/",
+        "start": "2027-01-31"
     },
     {
         "title": "XLII Campionato Xunta de Galicia de Atletismo Absoluto en Pista Curta",
@@ -483,18 +489,18 @@
         "title": "Campionato Xunta de Galicia de Campo a Través Sub14 – Sub12 – Sub10 2027 – XXX Memorial Alejandro Lorenzo",
         "place": "A designar",
         "url": "https://atletismo.gal/competicions/campionato-xunta-de-galicia-de-campo-a-traves-sub14-sub12-sub10-2027-xxx-memorial-alejandro-lorenzo/",
-        "start": "2027-02-20"
-    },
-    {
-        "title": "Xogade – Campionato de Galicia de Cros Escolar 2026/2027",
-        "place": "A designar",
-        "url": "https://atletismo.gal/competicions/xogade-campionato-de-galicia-de-cros-escolar-2026-2027/",
-        "start": "2027-02-20"
+        "start": "2027-02-14"
     },
     {
         "title": "XL Campionato Xunta de Galicia de Campo a Través Máster",
         "place": "A designar",
         "url": "https://atletismo.gal/competicions/xl-campionato-xunta-de-galicia-de-campo-a-traves-master/",
+        "start": "2027-02-14"
+    },
+    {
+        "title": "Xogade – Campionato de Galicia de Cros Escolar 2026/2027",
+        "place": "A designar",
+        "url": "https://atletismo.gal/competicions/xogade-campionato-de-galicia-de-cros-escolar-2026-2027/",
         "start": "2027-02-20"
     },
     {
